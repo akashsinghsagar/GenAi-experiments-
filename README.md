@@ -1,8 +1,8 @@
 # **Generative AI Lab Experiments**
 
-## **Yatharth Chopra**
-- **Roll No:** 2301420022
-- **Email:** 2301420022@krmu.edu.in
+## **AKASH SINGH SAGAR**
+- **Roll No:** 2301420056
+- **Email:** 2301420056@krmu.edu.in
 - **Program:** B.Tech CSE (Data Science)
 - **Semester:** 6
 
